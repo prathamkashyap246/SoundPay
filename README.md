@@ -240,7 +240,6 @@ This is a working prototype. Before handling real money, these need fixing:
 
 - **Limited real-device testing.** A full payment has run end to end on a real laptop and phone (see the demo video), but the range, jamming-resistance and noise numbers in the docs come from simulation and headless Chromium. Real speakers, microphones and rooms can change them a lot. Measure your own setup with `/rangetest.html`, and keep `AUDIO_MODE=both` or `ggwave` handy.
 - Some people (mostly under 25) can faintly hear 15 kHz. ggwave's ultrasonic mode starts there.
-<<<<<<< HEAD
 - Cheap laptop speakers vary a lot above 16 kHz. We can calibrate on the actual laptop (`/rangetest.html`) and keep
   the QR / typed-code fallback.
 - The hop modem has only been tested in simulation and in headless Chromium. Real speakers, microphones and
