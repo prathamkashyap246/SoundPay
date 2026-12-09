@@ -225,7 +225,6 @@ docs/           HOPMODEM.md · REPORT.md · UPI.md · DEMO.md · screenshots/
 
 ## Known limitations
 
-<<<<<<< HEAD
 This is a working prototype. In the time of scaling, we plan to fix these before handling real money : 
 =======
 This is a working prototype. Before handling real money, these need fixing:
